@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+  let name = "Isha";
+
+  document.write(name.includes("sh"));
+</script>
+
+</body>
+</html>
